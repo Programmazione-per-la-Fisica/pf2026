@@ -13,7 +13,7 @@ pf2026.pdf: $(TEXFILES)
 	echo '\input{flowcontrol.tex}' >> contents.tex
 	echo '\input{functions.tex}' >> contents.tex
 	echo '\input{reference.tex}' >> contents.tex
-	# echo '\input{class.tex}' >> contents.tex
+	echo '\input{class.tex}' >> contents.tex
 	# echo '\input{templates.tex}' >> contents.tex
 	# echo '\input{stl.tex}' >> contents.tex
 	# echo '\input{compilation.tex}' >> contents.tex
@@ -33,7 +33,7 @@ pf2026p.pdf: $(TEXFILES)
 	echo '\input{flowcontrol.tex}' >> contents.tex
 	echo '\input{functions.tex}' >> contents.tex
 	echo '\input{reference.tex}' >> contents.tex
-	# echo '\input{class.tex}' >> contents.tex
+	echo '\input{class.tex}' >> contents.tex
 	# echo '\input{templates.tex}' >> contents.tex
 	# echo '\input{stl.tex}' >> contents.tex
 	# echo '\input{compilation.tex}' >> contents.tex
